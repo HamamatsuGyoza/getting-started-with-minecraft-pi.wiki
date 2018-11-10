@@ -1,1 +1,1 @@
-こちらは`HamamatsuGyozaのwikiページです。
+**こちらはHamamatsuGyozaのwikiページです。**
